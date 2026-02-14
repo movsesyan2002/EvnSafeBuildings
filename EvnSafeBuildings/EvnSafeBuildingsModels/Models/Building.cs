@@ -7,7 +7,6 @@ public class Building
     public long? ArchitectId { get; set; }
 
     public DateTime CreatedAt { get; set; }
-
     public int NumberOfFloors { get; set; }
     public bool EmergencyMode { get; set; }
 

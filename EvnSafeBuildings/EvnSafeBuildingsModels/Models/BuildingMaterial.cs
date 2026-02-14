@@ -3,7 +3,6 @@ namespace EvnSafeBuildingsModels.Models;
 public class BuildingMaterial
 {
     public long Id { get; set; }
-
     public string Name { get; set; } = null!;
     public string? Description { get; set; }
 
